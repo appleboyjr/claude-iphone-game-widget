@@ -1,0 +1,26 @@
+{
+ "skill": "e73a1e9e.6bd51169",
+ "harness": "1.1",
+ "name": "Chess Trainer",
+ "prompt": "A game hub widget with Chess, Blackjack, Poker, Sudoku and Reversi that can be played on the iPhone screen. Blackjack and Poker use free practice chips, with stats. All game text is in English.",
+ "look": {
+  "idea": "your game, ready for the next move",
+  "style": "Green Club Board",
+  "level": 3,
+  "hero": "the board",
+  "palette": "felt green, white, black, yellow",
+  "type": "rounded",
+  "archetype": "board"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
